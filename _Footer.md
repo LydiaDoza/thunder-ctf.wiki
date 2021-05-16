@@ -1,1 +1,1 @@
-From Lydia ♥
+From Lydia 
