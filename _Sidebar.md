@@ -1,1 +1,1 @@
-1. [https://github.com/LydiaDoza/thunder-ctf/wiki](Home)
+1. [Home](https://github.com/LydiaDoza/thunder-ctf/wiki)
